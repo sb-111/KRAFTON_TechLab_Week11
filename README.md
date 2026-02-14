@@ -44,3 +44,28 @@ FObjImporter::LoadObjModel(... , bIsRightHanded = true) // 기본값
 | ------ | ----------------- | ------------------ | ----------------- |
 | 좌표계    | Z-Up, Left-Handed | Z-Up, Right-Handed | Z-Up, Left-Handed |
 | 버텍스 순서 | CW (시계 방향)        | CCW (반시계 방향)       | CW |
+
+
+---
+
+## 빌드 환경 설정
+
+### FBX SDK
+
+이 프로젝트는 FBX 파일 Import를 위해 Autodesk FBX SDK를 사용합니다.  
+라이선스 문제로 SDK는 레포에 포함되어 있지 않으며, 아래 링크에서 별도로 다운로드해야 합니다.
+
+1. [**FBX SDK (Google Drive)**](https://drive.google.com/file/d/1HH1irYxfik6dczjbIar-wSxGv4RYjwZe/view?usp=drive_link) 에서 압축 파일을 다운로드합니다.
+2. 압축을 해제하여 `Mundi/ThirdParty/FBXSDK/` 경로에 배치합니다.
+
+```
+Mundi/ThirdParty/FBXSDK/
+├── include/
+│   └── fbxsdk.h ...
+└── lib/
+    ├── debug/
+    └── release/
+```
+
+> FBX SDK를 배치하지 않으면 빌드에 실패합니다.
+
